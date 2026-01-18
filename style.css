@@ -1,0 +1,47 @@
+.t{
+    color: rgb(243, 248, 243);
+    font-size: 5rem;
+    margin-bottom: 25%;
+    font-weight: bolder;
+   
+
+}
+.i{
+
+   
+   
+}
+.d{
+    color: rgb(2, 254, 23);
+}
+.c{
+      background: linear-gradient(135deg, #195ae7, #0EA5E9);
+  border-radius: 20px;
+  padding: 25px;
+  color: #fffbfb;
+}
+.a{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.about{
+    margin-top: 30%;
+    font-size: 4rem;
+}
+.para{
+    display: flex;
+    font-size: large;
+    gap: 5px;
+}
+.pa{
+
+        background: linear-gradient(135deg, #2563EB, #70c9f3);
+  border-radius: 20px;
+  padding: 25px;
+  color: #fffefe;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  width: 115%;
+}
+.navbar{
+    background-color: #38b7f3;
+}
